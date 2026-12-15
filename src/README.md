@@ -6,6 +6,7 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 - View all available extracurricular activities
 - Sign up for activities
+- Teacher login for protected signup and unregister operations
 
 ## Getting Started
 
@@ -31,6 +32,9 @@ A super simple FastAPI application that allows students to view and sign up for 
 | ------ | ----------------------------------------------------------------- | ------------------------------------------------------------------- |
 | GET    | `/activities`                                                     | Get all activities with their details and current participant count |
 | POST   | `/activities/{activity_name}/signup?email=student@mergington.edu` | Sign up for an activity                                             |
+| POST   | `/login`                                                          | Authenticate a teacher                                              |
+| POST   | `/logout`                                                         | End a teacher session                                               |
+| GET    | `/auth/status`                                                    | Check whether the current browser is authenticated                   |
 
 ## Data Model
 
@@ -48,3 +52,12 @@ The application uses a simple data model with meaningful identifiers:
    - Grade level
 
 All data is stored in memory, which means data will be reset when the server restarts.
+
+## Teacher Login
+
+The demo teacher credentials are:
+
+- Username: `admin`
+- Password: `admin`
+
+Teacher credentials are stored in `teachers.json` with salted password hashes.
