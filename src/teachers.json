@@ -1,0 +1,9 @@
+{
+  "teachers": [
+    {
+      "username": "admin",
+      "salt": "admin-mode-salt",
+      "password_hash": "80119627e186ebe30c3fb25577034070997cf55a68c5a8731088f45371847e9d"
+    }
+  ]
+}
